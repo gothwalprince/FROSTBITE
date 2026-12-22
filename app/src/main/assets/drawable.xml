@@ -2,13 +2,53 @@
 <resources>
     <version>1</version>
 
+    <category title="System" />
+    <item drawable="fb_camera" />
+    <item drawable="fb_settings" />
+    <item drawable="fb_phone_manager" />
+
     <category title="Social" />
     <item drawable="fb_google_messages" />
-    <item drawable="fb_instagram" />
-    <item drawable="fb_telegram" />
     <item drawable="fb_whatsapp" />
+    <item drawable="fb_instagram" />
+    <item drawable="fb_facebook" />
+    <item drawable="fb_snapchat" />
+    <item drawable="fb_telegram" />
     <item drawable="fb_x" />
+    <item drawable="fb_reddit" />
+    <item drawable="fb_pinterest" />
+    <item drawable="fb_bitchord" />
+
+    <category title="Productivity" />
+    <item drawable="fb_chatgpt" />
+    <item drawable="fb_claude" />
+    <item drawable="fb_gemini" />
+    <item drawable="fb_grok" />
+    <item drawable="fb_gmail" />
+    <item drawable="fb_oneplus_notes" />
+    <item drawable="fb_mind_piolet" />
 
     <category title="Utilities" />
+    <item drawable="fb_chrome" />
+    <item drawable="fb_google" />
+    <item drawable="fb_blablacar" />
     <item drawable="fb_strava" />
+
+    <category title="Creativity" />
+    <item drawable="fb_google_photos" />
+
+    <category title="Entertainment" />
+    <item drawable="fb_spotify" />
+    <item drawable="fb_apple_music" />
+    <item drawable="fb_youtube_music" />
+    <item drawable="fb_youtube" />
+    <item drawable="fb_netflix" />
+    <item drawable="fb_bgmi" />
+    <item drawable="fb_codm" />
+    <item drawable="fb_free_fire" />
+
+    <category title="Finance" />
+    <item drawable="fb_google_wallet" />
+    <item drawable="fb_kotak_811" />
+    <item drawable="fb_yono_sbi" />
 </resources>

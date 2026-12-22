@@ -1,11 +1,41 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="icon_pack" translatable="false">
+        <item>fb_apple_music</item>
+        <item>fb_bgmi</item>
+        <item>fb_bitchord</item>
+        <item>fb_blablacar</item>
+        <item>fb_codm</item>
+        <item>fb_camera</item>
+        <item>fb_chatgpt</item>
+        <item>fb_chrome</item>
+        <item>fb_claude</item>
+        <item>fb_facebook</item>
+        <item>fb_free_fire</item>
+        <item>fb_gemini</item>
+        <item>fb_gmail</item>
         <item>fb_google_messages</item>
+        <item>fb_google_photos</item>
+        <item>fb_google_wallet</item>
+        <item>fb_google</item>
+        <item>fb_grok</item>
         <item>fb_instagram</item>
+        <item>fb_kotak_811</item>
+        <item>fb_mind_piolet</item>
+        <item>fb_netflix</item>
+        <item>fb_oneplus_notes</item>
+        <item>fb_phone_manager</item>
+        <item>fb_pinterest</item>
+        <item>fb_reddit</item>
+        <item>fb_settings</item>
+        <item>fb_snapchat</item>
+        <item>fb_spotify</item>
         <item>fb_strava</item>
         <item>fb_telegram</item>
         <item>fb_whatsapp</item>
         <item>fb_x</item>
+        <item>fb_yono_sbi</item>
+        <item>fb_youtube_music</item>
+        <item>fb_youtube</item>
     </string-array>
 </resources>

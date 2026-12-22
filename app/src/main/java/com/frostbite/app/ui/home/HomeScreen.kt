@@ -173,7 +173,7 @@ fun HomeScreen(
         item {
             FrostSectionHeader(
                 title = "Approved Collection",
-                subtitle = "Six FROSTBITE obsidian-glass icons",
+                subtitle = "${uiState.supportedIconCount} FROSTBITE obsidian-glass icons",
             )
             Spacer(modifier = Modifier.height(spacing.sm))
             FrostGlassCard(
@@ -194,7 +194,7 @@ fun HomeScreen(
                         }
                     }
                     FrostButton(
-                        label = "Browse All 6 Icons",
+                        label = "Browse All ${uiState.supportedIconCount} Icons",
                         onClick = onOpenIcons,
                         modifier = Modifier.fillMaxWidth(),
                     )

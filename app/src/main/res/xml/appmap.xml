@@ -6,4 +6,32 @@
     <item name="fb_telegram" class="org.telegram.ui.LaunchActivity" />
     <item name="fb_whatsapp" class="com.whatsapp.Main" />
     <item name="fb_x" class="com.twitter.android.StartActivity" />
+    <item name="fb_apple_music" class="com.apple.android.music.onboarding.activities.SplashActivity" />
+    <item name="fb_bgmi" class="com.epicgames.ue4.SplashActivity" />
+    <item name="fb_blablacar" class="com.comuto.main.MainActivity" />
+    <item name="fb_codm" class="com.tencent.tmgp.cod.CODMainActivity" />
+    <item name="fb_camera" class="com.oplus.camera.Camera" />
+    <item name="fb_chatgpt" class="com.openai.chatgpt.MainActivity" />
+    <item name="fb_chrome" class="com.google.android.apps.chrome.Main" />
+    <item name="fb_claude" class="com.anthropic.claude.MainActivity" />
+    <item name="fb_facebook" class="com.facebook.katana.LoginActivity" />
+    <item name="fb_free_fire" class="com.dts.freefireth.FFMainActivity" />
+    <item name="fb_gemini" class="com.google.android.apps.bard.shellapp.BardEntryPointActivity" />
+    <item name="fb_gmail" class="com.google.android.gm.ConversationListActivityGmail" />
+    <item name="fb_google" class="com.google.android.googlequicksearchbox.SearchActivity" />
+    <item name="fb_google_photos" class="com.google.android.apps.photos.home.HomeActivity" />
+    <item name="fb_google_wallet" class="com.google.commerce.tapandpay.android.cardlist.CardListActivity" />
+    <item name="fb_grok" class="ai.x.grok.MainActivity" />
+    <item name="fb_kotak_811" class="com.kotak811mobilebankingapp.instabanking.ui.SplashActivity" />
+    <item name="fb_netflix" class="com.netflix.mediaclient.ui.launch.UIWebViewActivity" />
+    <item name="fb_oneplus_notes" class="com.nearme.note.main.MainActivity" />
+    <item name="fb_phone_manager" class="com.coloros.phonemanager.MainActivity" />
+    <item name="fb_pinterest" class="com.pinterest.activity.PinterestActivity" />
+    <item name="fb_reddit" class="com.reddit.launch.main.MainActivity" />
+    <item name="fb_settings" class="com.android.settings.Settings" />
+    <item name="fb_snapchat" class="com.snapchat.android.LandingPageActivity" />
+    <item name="fb_spotify" class="com.spotify.music.MainActivity" />
+    <item name="fb_yono_sbi" class="com.sbi.lotusintouch.MainActivity" />
+    <item name="fb_youtube" class="com.google.android.youtube.app.honeycomb.Shell$HomeActivity" />
+    <item name="fb_youtube_music" class="com.google.android.apps.youtube.music.activities.MusicActivity" />
 </appmap>
