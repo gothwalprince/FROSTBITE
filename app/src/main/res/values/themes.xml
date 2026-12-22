@@ -1,4 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <style name="Theme.FROSTBITE" parent="android:Theme.Material.NoActionBar" />
+    <color name="frostbite_obsidian">#050608</color>
+
+    <style name="Theme.FROSTBITE" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/frostbite_obsidian</item>
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+
+    <style name="Theme.FROSTBITE.Splash" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/frostbite_obsidian</item>
+        <item name="postSplashScreenTheme">@style/Theme.FROSTBITE</item>
+    </style>
 </resources>
