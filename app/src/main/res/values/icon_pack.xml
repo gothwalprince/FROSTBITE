@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="icon_pack" translatable="false">
+        <item>fb_google_messages</item>
+        <item>fb_instagram</item>
+        <item>fb_strava</item>
+        <item>fb_telegram</item>
+        <item>fb_whatsapp</item>
+        <item>fb_x</item>
         <item>fb_apple_music</item>
         <item>fb_bgmi</item>
         <item>fb_bitchord</item>
@@ -14,12 +20,10 @@
         <item>fb_free_fire</item>
         <item>fb_gemini</item>
         <item>fb_gmail</item>
-        <item>fb_google_messages</item>
+        <item>fb_google</item>
         <item>fb_google_photos</item>
         <item>fb_google_wallet</item>
-        <item>fb_google</item>
         <item>fb_grok</item>
-        <item>fb_instagram</item>
         <item>fb_kotak_811</item>
         <item>fb_mind_piolet</item>
         <item>fb_netflix</item>
@@ -30,12 +34,122 @@
         <item>fb_settings</item>
         <item>fb_snapchat</item>
         <item>fb_spotify</item>
-        <item>fb_strava</item>
-        <item>fb_telegram</item>
-        <item>fb_whatsapp</item>
-        <item>fb_x</item>
         <item>fb_yono_sbi</item>
-        <item>fb_youtube_music</item>
         <item>fb_youtube</item>
+        <item>fb_youtube_music</item>
+        <item>fb_adobe_acrobat_reader</item>
+        <item>fb_microsoft_copilot</item>
+        <item>fb_microsoft_outlook</item>
+        <item>fb_microsoft_teams</item>
+        <item>fb_notion</item>
+        <item>fb_perplexity</item>
+        <item>fb_zoom</item>
+        <item>fb_amazon_prime_video</item>
+        <item>fb_bookmyshow</item>
+        <item>fb_clash_of_clans</item>
+        <item>fb_jiohotstar</item>
+        <item>fb_minecraft</item>
+        <item>fb_sonyliv</item>
+        <item>fb_zee5</item>
+        <item>fb_bhim</item>
+        <item>fb_cred</item>
+        <item>fb_google_pay</item>
+        <item>fb_groww</item>
+        <item>fb_paytm</item>
+        <item>fb_phonepe</item>
+        <item>fb_zerodha_kite</item>
+        <item>fb_cult_fit</item>
+        <item>fb_google_fit</item>
+        <item>fb_healthifyme</item>
+        <item>fb_samsung_health</item>
+        <item>fb_bigbasket</item>
+        <item>fb_blinkit</item>
+        <item>fb_dominos</item>
+        <item>fb_swiggy</item>
+        <item>fb_zepto</item>
+        <item>fb_zomato</item>
+        <item>fb_google_calendar</item>
+        <item>fb_google_docs</item>
+        <item>fb_google_drive</item>
+        <item>fb_google_keep</item>
+        <item>fb_google_maps</item>
+        <item>fb_google_meet</item>
+        <item>fb_google_play_store</item>
+        <item>fb_google_sheets</item>
+        <item>fb_ajio</item>
+        <item>fb_amazon</item>
+        <item>fb_flipkart</item>
+        <item>fb_meesho</item>
+        <item>fb_myntra</item>
+        <item>fb_nykaa</item>
+        <item>fb_olx</item>
+        <item>fb_discord</item>
+        <item>fb_facebook_messenger</item>
+        <item>fb_linkedin</item>
+        <item>fb_quora</item>
+        <item>fb_signal</item>
+        <item>fb_threads</item>
+        <item>fb_truecaller</item>
+        <item>fb_calculator</item>
+        <item>fb_clock</item>
+        <item>fb_contacts</item>
+        <item>fb_files_by_google</item>
+        <item>fb_phone</item>
+        <item>fb_irctc_rail_connect</item>
+        <item>fb_makemytrip</item>
+        <item>fb_ola</item>
+        <item>fb_rapido</item>
+        <item>fb_redbus</item>
+        <item>fb_uber</item>
+        <item>fb_angel_one</item>
+        <item>fb_au_0101</item>
+        <item>fb_axis_mobile</item>
+        <item>fb_dhan</item>
+        <item>fb_hdfc_bank</item>
+        <item>fb_icici_imobile</item>
+        <item>fb_idfc_first_bank</item>
+        <item>fb_upstox</item>
+        <item>fb_amazon_music</item>
+        <item>fb_audible</item>
+        <item>fb_crunchyroll</item>
+        <item>fb_jiosaavn</item>
+        <item>fb_kindle</item>
+        <item>fb_mx_player</item>
+        <item>fb_pocket_fm</item>
+        <item>fb_twitch</item>
+        <item>fb_vlc</item>
+        <item>fb_canva</item>
+        <item>fb_microsoft_authenticator</item>
+        <item>fb_microsoft_edge</item>
+        <item>fb_microsoft_excel</item>
+        <item>fb_microsoft_onedrive</item>
+        <item>fb_microsoft_powerpoint</item>
+        <item>fb_microsoft_word</item>
+        <item>fb_slack</item>
+        <item>fb_trello</item>
+        <item>fb_croma</item>
+        <item>fb_firstcry</item>
+        <item>fb_lenskart</item>
+        <item>fb_pepperfry</item>
+        <item>fb_reliance_digital</item>
+        <item>fb_tata_cliq</item>
+        <item>fb_airtel_thanks</item>
+        <item>fb_bsnl_selfcare</item>
+        <item>fb_myjio</item>
+        <item>fb_tata_neu</item>
+        <item>fb_vi</item>
+        <item>fb_abhibus</item>
+        <item>fb_airbnb</item>
+        <item>fb_booking_com</item>
+        <item>fb_cleartrip</item>
+        <item>fb_ixigo</item>
+        <item>fb_rapido_captain</item>
+        <item>fb_yatra</item>
+        <item>fb_adobe_scan</item>
+        <item>fb_camscanner</item>
+        <item>fb_dropbox</item>
+        <item>fb_google_authenticator</item>
+        <item>fb_microsoft_lens</item>
+        <item>fb_speedtest_by_ookla</item>
     </string-array>
 </resources>
