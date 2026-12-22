@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appmap>
+    <item name="fb_google_messages" class="com.google.android.apps.messaging.ui.ConversationListActivity" />
+    <item name="fb_instagram" class="com.instagram.android.activity.MainTabActivity" />
+    <item name="fb_strava" class="com.strava.MainActivity" />
+    <item name="fb_telegram" class="org.telegram.ui.LaunchActivity" />
+    <item name="fb_whatsapp" class="com.whatsapp.Main" />
+    <item name="fb_x" class="com.twitter.android.StartActivity" />
+</appmap>

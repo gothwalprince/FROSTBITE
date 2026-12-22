@@ -1,12 +1,13 @@
 package com.frostbite.app
 
+import android.graphics.Color
 import android.os.Bundle
 import androidx.activity.ComponentActivity
+import androidx.activity.SystemBarStyle
 import androidx.activity.compose.setContent
 import androidx.activity.enableEdgeToEdge
 import androidx.core.splashscreen.SplashScreen.Companion.installSplashScreen
-import com.frostbite.app.ui.home.HomeRoute
-import com.frostbite.app.ui.theme.FrostbiteTheme
+import com.frostbite.app.ui.navigation.FrostAppShell
 
 /**
  * Single-activity entry point for FROSTBITE.
@@ -15,11 +16,12 @@ class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         installSplashScreen()
         super.onCreate(savedInstanceState)
-        enableEdgeToEdge()
+        enableEdgeToEdge(
+            statusBarStyle = SystemBarStyle.dark(Color.TRANSPARENT),
+            navigationBarStyle = SystemBarStyle.dark(Color.TRANSPARENT),
+        )
         setContent {
-            FrostbiteTheme {
-                HomeRoute()
-            }
+            FrostAppShell()
         }
     }
 }

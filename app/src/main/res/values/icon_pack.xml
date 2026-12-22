@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="icon_pack" translatable="false">
+        <item>fb_google_messages</item>
+        <item>fb_instagram</item>
+        <item>fb_strava</item>
+        <item>fb_telegram</item>
+        <item>fb_whatsapp</item>
+        <item>fb_x</item>
+    </string-array>
+</resources>

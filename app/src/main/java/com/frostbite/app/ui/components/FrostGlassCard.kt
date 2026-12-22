@@ -14,8 +14,9 @@ import com.frostbite.app.ui.theme.FrostbiteTheme
 import com.frostbite.app.ui.theme.frostGlassSurface
 
 /**
- * Reusable frozen-glass container with obsidian translucency, inner reflection,
- * directional icy border, and restrained corner frost accents.
+ * Reusable frozen-glass container matching the FROSTBITE master visual reference:
+ * deep obsidian interior, multi-layered beveled icy rim, diagonal glass reflection,
+ * and restrained crystalline edge treatment with an unobstructed content core.
  */
 @Composable
 fun FrostGlassCard(
@@ -35,13 +36,13 @@ fun FrostGlassCard(
                 elevation = glass.elevation,
                 shape = shape,
                 ambientColor = colors.obsidian,
-                spotColor = colors.obsidian,
+                spotColor = colors.iceBlue.copy(alpha = 0.22f),
             )
             .clip(shape)
             .frostGlassSurface(
                 cornerRadius = cornerRadius,
                 colors = colors,
-                borderWidth = glass.borderWidth,
+                glass = glass,
                 showCornerFrost = showCornerFrost,
             )
             .padding(contentPadding),

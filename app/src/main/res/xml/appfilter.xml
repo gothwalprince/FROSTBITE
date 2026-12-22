@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- FROSTBITE Six-Icon AppFilter (ColorOS 17 & Standard Launchers) -->
+    <scale factor="1.0" />
+
+    <!-- Google Messages -->
+    <item component="ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity}" drawable="fb_google_messages" />
+    <item component="ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.home.HomeActivity}" drawable="fb_google_messages" />
+    <item component="ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.main.MainActivity}" drawable="fb_google_messages" />
+
+    <!-- Instagram -->
+    <item component="ComponentInfo{com.instagram.android/com.instagram.android.activity.MainTabActivity}" drawable="fb_instagram" />
+    <item component="ComponentInfo{com.instagram.android/com.instagram.mainactivity.LauncherActivity}" drawable="fb_instagram" />
+    <item component="ComponentInfo{com.instagram.android/com.instagram.mainactivity.InstagramMainActivity}" drawable="fb_instagram" />
+
+    <!-- Strava -->
+    <item component="ComponentInfo{com.strava/com.strava.MainActivity}" drawable="fb_strava" />
+    <item component="ComponentInfo{com.strava/com.strava.SplashActivity}" drawable="fb_strava" />
+
+    <!-- Telegram -->
+    <item component="ComponentInfo{org.telegram.messenger/org.telegram.ui.LaunchActivity}" drawable="fb_telegram" />
+    <item component="ComponentInfo{org.telegram.messenger/org.telegram.messenger.DefaultIcon}" drawable="fb_telegram" />
+    <item component="ComponentInfo{org.telegram.messenger.web/org.telegram.ui.LaunchActivity}" drawable="fb_telegram" />
+
+    <!-- WhatsApp -->
+    <item component="ComponentInfo{com.whatsapp/com.whatsapp.Main}" drawable="fb_whatsapp" />
+    <item component="ComponentInfo{com.whatsapp/com.whatsapp.HomeActivity}" drawable="fb_whatsapp" />
+
+    <!-- X -->
+    <item component="ComponentInfo{com.twitter.android/com.twitter.android.StartActivity}" drawable="fb_x" />
+    <item component="ComponentInfo{com.twitter.android/com.twitter.app.main.MainActivity}" drawable="fb_x" />
+</resources>

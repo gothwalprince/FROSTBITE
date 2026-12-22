@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <version>1</version>
+
+    <category title="Social" />
+    <item drawable="fb_google_messages" />
+    <item drawable="fb_instagram" />
+    <item drawable="fb_telegram" />
+    <item drawable="fb_whatsapp" />
+    <item drawable="fb_x" />
+
+    <category title="Utilities" />
+    <item drawable="fb_strava" />
+</resources>
