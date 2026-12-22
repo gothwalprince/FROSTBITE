@@ -1,7 +1,8 @@
-# Built-in Gradle & Android Studio ignores
+# Gradle & Android Studio
 *.iml
-.gradle
+.gradle/
 /local.properties
+local.properties
 /.idea/caches
 /.idea/libraries
 /.idea/modules.xml
@@ -9,11 +10,13 @@
 /.idea/navEditor.xml
 /.idea/assetWizardSettings.xml
 .DS_Store
+
+# Build outputs
 build/
 /captures
+captures/
 .externalNativeBuild
 .cxx
-local.properties
 *.apk
 *.ap_
 *.aab
@@ -24,9 +27,18 @@ gen/
 out/
 release/
 proguard/
+.navigation/
+*.hprof
+
+# Signing credentials, keystores, and secrets (never commit)
 *.jks
 *.keystore
 !debug.keystore
-.navigation/
-captures/
-*.hprof
+*.p12
+*.pem
+*.key
+keystore.properties
+signing.properties
+secrets.properties
+google-services.json
+service-account*.json
