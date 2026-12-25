@@ -4,11 +4,11 @@ plugins {
 }
 
 android {
-    namespace = "com.frostbite.app"
+    namespace = "com.thevengeance.frostbite"
     compileSdk = 37
 
     defaultConfig {
-        applicationId = "com.frostbite.app"
+        applicationId = "com.thevengeance.frostbite"
         minSdk = 26
         targetSdk = 37
         versionCode = 3

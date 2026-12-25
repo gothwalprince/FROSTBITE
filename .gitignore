@@ -42,3 +42,7 @@ signing.properties
 secrets.properties
 google-services.json
 service-account*.json
+
+# Raw icon source archives and local processing/backup directories
+FROSTBITE ICONS/
+Processing/

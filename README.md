@@ -13,7 +13,7 @@ FROSTBITE is an Android application built with Kotlin, Jetpack Compose, and Mate
 - **Android Gradle Plugin:** `9.5.0`
 - **JDK:** 21
 - **SDK:** `minSdk = 26`, `compileSdk = 37`, `targetSdk = 37`
-- **Application ID:** `com.frostbite.app` (debug builds use `.debug` suffix)
+- **Application ID:** `com.thevengeance.frostbite` (debug builds use `.debug` suffix)
 - **Monetization:** Free; no advertisements, billing, or tracking SDKs.
 
 ## Project Structure
@@ -25,7 +25,7 @@ FROSTBITE/
 │   ├── proguard-rules.pro
 │   └── src/main/
 │       ├── AndroidManifest.xml
-│       ├── java/com/frostbite/app/
+│       ├── java/com/thevengeance/frostbite/
 │       │   ├── MainActivity.kt
 │       │   └── ui/
 │       │       ├── home/

@@ -6,7 +6,7 @@
 }
 
 # Preserve BuildConfig fields if accessed dynamically
--keepclassmembers class com.frostbite.app.BuildConfig {
+-keepclassmembers class com.thevengeance.frostbite.BuildConfig {
     public static final <fields>;
 }
 
