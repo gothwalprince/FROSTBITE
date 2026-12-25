@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- FROSTBITE Complete 650-Icon AppFilter (ColorOS 17 & Standard Launchers) -->
+    <!-- FROSTBITE Complete 707-Icon AppFilter (ColorOS 17 & Standard Launchers) -->
     <scale factor="1.0" />
 
     <item component="ComponentInfo{com.google.android.apps.messaging/com.google.android.apps.messaging.ui.ConversationListActivity}" drawable="fb_google_messages" />
@@ -343,4 +343,32 @@
     <item component="ComponentInfo{com.amazon.dee.app/com.amazon.dee.app.Launcher}" drawable="fb_amazon_alexa" />
     <item component="ComponentInfo{com.ringapp/com.ring.launch.LaunchActivity}" drawable="fb_ring" />
     <item component="ComponentInfo{com.termux/com.termux.app.TermuxActivity}" drawable="fb_termux" />
+    <item component="ComponentInfo{idm.internet.download.manager/idm.internet.download.manager.MainActivity}" drawable="fb_1dm" />
+    <item component="ComponentInfo{com.dv.adm/com.dv.adm.Main}" drawable="fb_adm" />
+    <item component="ComponentInfo{com.aftership.AfterShip/com.aftership.AfterShip.MainActivity}" drawable="fb_aftership" />
+    <item component="ComponentInfo{com.gombosdev.ampere/com.gombosdev.ampere.MainActivity}" drawable="fb_ampere" />
+    <item component="ComponentInfo{com.handycloset.android.eraser/com.handycloset.android.eraser.MainActivity}" drawable="fb_background_eraser" />
+    <item component="ComponentInfo{jp.co.canon.android.printservice.plugin/jp.co.canon.android.printservice.plugin.activity.MainActivity}" drawable="fb_canon_print_service" />
+    <item component="ComponentInfo{com.chess/com.chess.home.HomeActivity}" drawable="fb_chess" />
+    <item component="ComponentInfo{com.cv.docscanner/com.cv.docscanner.activity.AppMainActivity}" drawable="fb_doc_scanner" />
+    <item component="ComponentInfo{com.google.android.apps.adm/com.google.android.apps.adm.activities.MainActivity}" drawable="fb_find_hub" />
+    <item component="ComponentInfo{com.evozi.injector/com.evozi.injector.MainActivity}" drawable="fb_http_injector" />
+    <item component="ComponentInfo{com.oplus.consumerIRApp/com.oplus.consumerIRApp.MainActivity}" drawable="fb_ir_remote" />
+    <item component="ComponentInfo{com.jio.jfs/com.jio.jfs.MainActivity}" drawable="fb_jiofinance" />
+    <item component="ComponentInfo{com.appsomniacs.da2/com.appsomniacs.da2.DA2Activity}" drawable="fb_mini_militia_classic" />
+    <item component="ComponentInfo{bin.mt.plus/bin.mt.plus.Main}" drawable="fb_mt_manager" />
+    <item component="ComponentInfo{net.oneplus.forums/net.oneplus.forums.ui.MainActivity}" drawable="fb_oneplus_community" />
+    <item component="ComponentInfo{com.oneplus.mall/com.oneplus.mall.MainActivity}" drawable="fb_oneplus_store" />
+    <item component="ComponentInfo{com.google.android.apps.playconsole/com.google.android.apps.playconsole.activity.MainActivity}" drawable="fb_play_console" />
+    <item component="ComponentInfo{com.scee.psxandroid/com.scee.psxandroid.activity.TopActivity}" drawable="fb_ps_app" />
+    <item component="ComponentInfo{com.rarlab.rar/com.rarlab.rar.MainActivity}" drawable="fb_rar" />
+    <item component="ComponentInfo{com.realmestore.app/com.realmestore.app.MainActivity}" drawable="fb_realme_store" />
+    <item component="ComponentInfo{com.oplus.soundrecorder/com.oplus.soundrecorder.MainActivity}" drawable="fb_recorder" />
+    <item component="ComponentInfo{by4a.setedit22/by4a.setedit22.MainActivity}" drawable="fb_settings_database_editor" />
+    <item component="ComponentInfo{moe.shizuku.privileged.api/moe.shizuku.manager.MainActivity}" drawable="fb_shizuku" />
+    <item component="ComponentInfo{com.microsoft.android.smsorganizer/com.microsoft.android.smsorganizer.ui.activity.MainActivity}" drawable="fb_sms_organizer" />
+    <item component="ComponentInfo{cn.wps.moffice_eng/cn.wps.moffice.documentmanager.PreStartActivity2}" drawable="fb_wps_office" />
+    <item component="ComponentInfo{com.lonelycatgames.Xplore/com.lonelycatgames.Xplore.Browser}" drawable="fb_x_plore" />
+    <item component="ComponentInfo{ru.zdevs.zarchiver/ru.zdevs.zarchiver.ZArchiver}" drawable="fb_zarchiver" />
+    <item component="ComponentInfo{com.oneplus.brickmode/com.oneplus.brickmode.activity.HomeActivity}" drawable="fb_zen_space" />
 </resources>

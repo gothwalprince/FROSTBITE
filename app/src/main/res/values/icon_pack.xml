@@ -651,5 +651,62 @@
         <item>fb_replit</item>
         <item>fb_cursor</item>
         <item>fb_runway</item>
+        <item>fb_1dm</item>
+        <item>fb_aadhaar</item>
+        <item>fb_adm</item>
+        <item>fb_aftership</item>
+        <item>fb_ampere</item>
+        <item>fb_auto_clicker</item>
+        <item>fb_background_eraser</item>
+        <item>fb_canon_print_service</item>
+        <item>fb_chess</item>
+        <item>fb_code_studio</item>
+        <item>fb_doc_scanner</item>
+        <item>fb_documents</item>
+        <item>fb_edits</item>
+        <item>fb_equal_ai</item>
+        <item>fb_filekit_by_matrix</item>
+        <item>fb_find_hub</item>
+        <item>fb_gps_cam_by_matrix</item>
+        <item>fb_gram</item>
+        <item>fb_hdfc_bank_app</item>
+        <item>fb_http_injector</item>
+        <item>fb_ipo_ji</item>
+        <item>fb_ir_remote</item>
+        <item>fb_jiofinance</item>
+        <item>fb_matrix_http_server</item>
+        <item>fb_mini_militia_classic</item>
+        <item>fb_mt_manager</item>
+        <item>fb_myrku</item>
+        <item>fb_netmeter</item>
+        <item>fb_novaconvert</item>
+        <item>fb_oneplus_community</item>
+        <item>fb_oneplus_store</item>
+        <item>fb_onetap</item>
+        <item>fb_oppo_community</item>
+        <item>fb_osee</item>
+        <item>fb_phone_temperature</item>
+        <item>fb_play_console</item>
+        <item>fb_ps_app</item>
+        <item>fb_rar</item>
+        <item>fb_realme_community</item>
+        <item>fb_realme_store</item>
+        <item>fb_recorder</item>
+        <item>fb_rku_wifi_keeper</item>
+        <item>fb_rrl_saarthi</item>
+        <item>fb_settings_database_editor</item>
+        <item>fb_shizuku</item>
+        <item>fb_sms_organizer</item>
+        <item>fb_suno</item>
+        <item>fb_super_money</item>
+        <item>fb_svplayer</item>
+        <item>fb_tips</item>
+        <item>fb_translate</item>
+        <item>fb_wallet</item>
+        <item>fb_wps_office</item>
+        <item>fb_wwr</item>
+        <item>fb_x_plore</item>
+        <item>fb_zarchiver</item>
+        <item>fb_zen_space</item>
     </string-array>
 </resources>

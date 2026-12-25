@@ -308,4 +308,32 @@
     <item name="fb_amazon_alexa" class="com.amazon.dee.app.Launcher" />
     <item name="fb_ring" class="com.ring.launch.LaunchActivity" />
     <item name="fb_termux" class="com.termux.app.TermuxActivity" />
+    <item name="fb_1dm" class="idm.internet.download.manager.MainActivity" />
+    <item name="fb_adm" class="com.dv.adm.Main" />
+    <item name="fb_aftership" class="com.aftership.AfterShip.MainActivity" />
+    <item name="fb_ampere" class="com.gombosdev.ampere.MainActivity" />
+    <item name="fb_background_eraser" class="com.handycloset.android.eraser.MainActivity" />
+    <item name="fb_canon_print_service" class="jp.co.canon.android.printservice.plugin.activity.MainActivity" />
+    <item name="fb_chess" class="com.chess.home.HomeActivity" />
+    <item name="fb_doc_scanner" class="com.cv.docscanner.activity.AppMainActivity" />
+    <item name="fb_find_hub" class="com.google.android.apps.adm.activities.MainActivity" />
+    <item name="fb_http_injector" class="com.evozi.injector.MainActivity" />
+    <item name="fb_ir_remote" class="com.oplus.consumerIRApp.MainActivity" />
+    <item name="fb_jiofinance" class="com.jio.jfs.MainActivity" />
+    <item name="fb_mini_militia_classic" class="com.appsomniacs.da2.DA2Activity" />
+    <item name="fb_mt_manager" class="bin.mt.plus.Main" />
+    <item name="fb_oneplus_community" class="net.oneplus.forums.ui.MainActivity" />
+    <item name="fb_oneplus_store" class="com.oneplus.mall.MainActivity" />
+    <item name="fb_play_console" class="com.google.android.apps.playconsole.activity.MainActivity" />
+    <item name="fb_ps_app" class="com.scee.psxandroid.activity.TopActivity" />
+    <item name="fb_rar" class="com.rarlab.rar.MainActivity" />
+    <item name="fb_realme_store" class="com.realmestore.app.MainActivity" />
+    <item name="fb_recorder" class="com.oplus.soundrecorder.MainActivity" />
+    <item name="fb_settings_database_editor" class="by4a.setedit22.MainActivity" />
+    <item name="fb_shizuku" class="moe.shizuku.manager.MainActivity" />
+    <item name="fb_sms_organizer" class="com.microsoft.android.smsorganizer.ui.activity.MainActivity" />
+    <item name="fb_wps_office" class="cn.wps.moffice.documentmanager.PreStartActivity2" />
+    <item name="fb_x_plore" class="com.lonelycatgames.Xplore.Browser" />
+    <item name="fb_zarchiver" class="ru.zdevs.zarchiver.ZArchiver" />
+    <item name="fb_zen_space" class="com.oneplus.brickmode.activity.HomeActivity" />
 </appmap>
